@@ -1,4 +1,4 @@
-#### `toObject<V>(map: HashMap<string, V>): HashMap<string, V> & { [key: string]: V }`
+###### `toObject<V>(map: HashMap<string, V>): HashMap<string, V> & { [key: string]: V }`
 
 Use a proxy to create an "object" that can be destructured and used just like a
 regular object.
