@@ -6,7 +6,9 @@ regular object.
 ```typescript
 import { HashMap, fromArray, get, has, keys, remove, set } from '@typed/hashmap';
 
-function toObject<V>(map: HashMap<string, V>): HashMap<string, V> & { [key: string]: V } {
+function toObject<V>(
+  map: HashMap<string, V>): HashMap<string, V> & { [key: string]: V } 
+{
   return new Proxy(Object.assign({}, map), {
     get(target, property) {
       return get(property.toString(), target) || void 0;
