@@ -13,7 +13,7 @@ function toObject<V>(map: HashMap<string, V>): HashMap<string, V> & { [key: stri
     },
 
     has(target, property) {
-      return has(property, target as HashMap<string, V>);
+      return has(property, target);
     },
 
     set(target, property, value) {
